@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+langchain
+langchain-openai
+chromadb
+numpy
+pandas
+scikit-learn
+PyJWT
+python-multipart
+pypdf
+
+
+
